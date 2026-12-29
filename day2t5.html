@@ -4,18 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>User Registration Form</title>
-  <style>
-    body { font-family: Verdana, sans-serif; background: #eef2f7; padding: 20px; }
-    form { max-width: 440px; margin: auto; background: #fff; padding: 24px; border: 1px solid #ccc; border-radius: 8px; }
-    h2 { text-align: center; }
-    label { display: block; margin-top: 14px; font-weight: bold; }
-    input, select { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
-    fieldset { margin-top: 14px; }
-    fieldset label, .terms { font-weight: normal; }
-    fieldset label { display: inline-block; margin: 0 12px 0 0; }
-    input[type="radio"], input[type="checkbox"] { width: auto; }
-    button { margin-top: 20px; width: 100%; padding: 10px; cursor: pointer; }
-  </style>
+  
 </head>
 <body>
   <form action="#" method="post">
@@ -71,17 +60,5 @@
     <button type="submit">Submit</button>
   </form>
 
-  <script>
-    const password = document.getElementById("password");
-    const confirmBox = document.getElementById("confirm");
-
-    function checkMatch() {
-      confirmBox.setCustomValidity(
-        password.value === confirmBox.value ? "" : "Passwords do not match"
-      );
-    }
-    password.addEventListener("input", checkMatch);
-    confirmBox.addEventListener("input", checkMatch);
-  </script>
 </body>
 </html>
