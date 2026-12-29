@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration Portal</h1>
+        <p class="subtitle">Fill in the details to register as a student.</p>
+
+        <!-- Department Information Table -->
+        <h2>Available Departments</h2>
+
+        <table>
+            <tr>
+                <th>Department</th>
+                <th>Course Duration</th>
+            </tr>
+            <tr>
+                <td>Computer Engineering</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>Electronics Engineering</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>Mechanical Engineering</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>Civil Engineering</td>
+                <td>4 Years</td>
+            </tr>
+            <tr>
+                <td>Information Technology</td>
+                <td>4 Years</td>
+            </tr>
+        </table>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <!-- Section 1: Student Details -->
+            <fieldset>
+                <legend>Student Details</legend>
+
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="roll">Roll Number:</label>
+                <input type="number" id="roll" name="roll"
+                       placeholder="Enter roll number" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="example@gmail.com" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}"
+                       placeholder="Enter 10-digit phone number" required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+
+                <label>Gender:</label>
+
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </div>
+            </fieldset>
+
+
+            <!-- Section 2: Academic Information -->
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <label for="department">Department:</label>
+                <select id="department" name="department" required>
+                    <option value="">Select Department</option>
+                    <option>Computer Engineering</option>
+                    <option>Electronics Engineering</option>
+                    <option>Mechanical Engineering</option>
+                    <option>Civil Engineering</option>
+                    <option>Information Technology</option>
+                </select>
+
+                <label for="semester">Semester:</label>
+                <select id="semester" name="semester" required>
+                    <option value="">Select Semester</option>
+                    <option>Semester 1</option>
+                    <option>Semester 2</option>
+                    <option>Semester 3</option>
+                    <option>Semester 4</option>
+                    <option>Semester 5</option>
+                    <option>Semester 6</option>
+                    <option>Semester 7</option>
+                    <option>Semester 8</option>
+                </select>
+
+                <label>Subjects:</label>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="subjects" value="Java"> Java</label>
+                    <label><input type="checkbox" name="subjects" value="Python"> Python</label>
+                    <label><input type="checkbox" name="subjects" value="DBMS"> DBMS</label>
+                    <label><input type="checkbox" name="subjects" value="Web Development"> Web Development</label>
+                    <label><input type="checkbox" name="subjects" value="Computer Networks"> Computer Networks</label>
+                </div>
+            </fieldset>
+
+
+            <!-- Section 3: Address -->
+            <fieldset>
+                <legend>Address Details</legend>
+
+                <label for="city">City:</label>
+                <input type="text" id="city" name="city" required>
+
+                <label for="state">State:</label>
+                <input type="text" id="state" name="state" required>
+
+                <label for="country">Country:</label>
+                <input type="text" id="country" name="country" required>
+
+                <label for="pin">PIN Code:</label>
+                <input type="text" id="pin" name="pin"
+                       pattern="[0-9]{6}"
+                       placeholder="Enter 6-digit PIN code" required>
+            </fieldset>
+
+
+            <!-- Section 4: Uploads -->
+            <fieldset>
+                <legend>Document Uploads</legend>
+
+                <label for="photo">Student Photograph:</label>
+                <input type="file" id="photo" name="photo"
+                       accept="image/*" required>
+
+                <label for="resume">Resume (Optional):</label>
+                <input type="file" id="resume" name="resume"
+                       accept=".pdf,.doc,.docx">
+            </fieldset>
+
+
+            <!-- Section 5: Declaration -->
+            <fieldset>
+                <legend>Declaration</legend>
+
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">
+                        I agree to the Terms and Conditions and confirm
+                        that the information provided is correct.
+                    </label>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Submit Registration</button>
+                    <button type="reset" class="reset-btn">Reset Form</button>
+                </div>
+            </fieldset>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

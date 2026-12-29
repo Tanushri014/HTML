@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    padding: 30px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #243b64;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #243b64;
+    margin-bottom: 15px;
+}
+
+/* Department Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #243b64;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f5fa;
+}
+
+/* Form Sections */
+fieldset {
+    border: 1px solid #b8c5d6;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    font-size: 18px;
+    font-weight: bold;
+    color: #243b64;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 7px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="file"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #315da8;
+    box-shadow: 0 0 4px rgba(49, 93, 168, 0.3);
+}
+
+/* Radio Buttons */
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.radio-group label {
+    display: inline;
+    font-weight: normal;
+}
+
+.radio-group input {
+    margin-left: 5px;
+}
+
+/* Subject Checkboxes */
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+}
+
+.checkbox-group input {
+    margin-right: 5px;
+}
+
+/* Declaration */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.terms label {
+    font-weight: normal;
+}
+
+.terms input {
+    width: 17px;
+    height: 17px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    background-color: #243b64;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #365b96;
+}
+
+.reset-btn {
+    background-color: #777;
+}
+
+.reset-btn:hover {
+    background-color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .radio-group,
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    table th, table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
